@@ -52,6 +52,16 @@ This portfolio brings together professional product-domain context and practical
   <img src="assets/product-operating-model.svg" alt="Product operating model: discover, strategise, define, deliver and learn" width="100%" />
 </div>
 
+## Featured decision story
+
+**Start here:** [Why booking approval is not booking confirmation](FEATURED-DECISION-STORY.md)
+
+This reconstructed decision narrative demonstrates problem framing, alternatives, MVP boundaries, assumptions and validation measures. It is separate from employer deliverables and does not claim a shipped feature.
+
+**Suggested recruiter path:** featured decision story → Corporate Travel PRD → API integration example → remaining product capability areas.
+
+---
+
 ## ◈ Product domains
 
 <table>
