@@ -32,7 +32,6 @@ I bring 4+ years of experience across business analysis, product requirements, t
 | Start here | What you can evaluate |
 |---|---|
 | [Corporate Travel Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform) | B2B SaaS product thinking: request-to-book journey, policy decisions, supplier integrations, roadmap, metrics and operational risks |
-| [Technical Product Management Lab](https://github.com/NithinRavindran/Technical-Product-Management-Lab) | API contracts, Postman examples, system boundaries, integration failure handling and technical requirements |
 | [Product Management Ownership](https://github.com/NithinRavindran/Product_Management_Ownership) | Discovery, product strategy, prioritisation, requirements, delivery and cross-domain case studies |
 
 **Suggested 10-minute review:** Start with the Corporate Travel PRD, inspect the booking lifecycle and integration artefacts, then review the technical API example. This sequence shows the problem, product decisions and technical implications without requiring a tour of every folder.
@@ -131,7 +130,6 @@ Reusable frameworks and reconstructed artefacts that show how I structure produc
 | **02 · Product discovery** | Problem framing, research plans, personas, interviews and journeys | [Explore →](02-product-discovery/README.md) |
 | **03 · Product requirements** | PRDs, user stories, acceptance criteria and traceability | [Explore →](03-product-requirements/README.md) |
 | **04 · Prioritisation** | RICE, MoSCoW, trade-offs and decision logs | [Explore →](04-prioritisation/README.md) |
-| **05 · Product analytics** | KPI definitions, funnels, events and North Star metrics | [Explore →](05-product-analytics/README.md) |
 | **06 · Product delivery** | Backlog refinement, sprint planning, UAT and release readiness | [Explore →](06-product-delivery/README.md) |
 | **07 · Technical Product Management** | APIs, system context, integration risks and technical requirements | [Explore →](07-technical-product-management/README.md) |
 | **08 · AI Product Management Learning Lab** | LLMs, RAG, AI agents, evaluation and responsible AI | [Explore →](08-ai-product-management/README.md) |
