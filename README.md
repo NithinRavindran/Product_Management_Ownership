@@ -23,6 +23,25 @@
 
 ---
 
+## Recruiter quick start
+
+**Target positioning:** Technical Product Manager · B2B SaaS · API Integrations · Product Strategy & Delivery
+
+I bring 4+ years of experience across business analysis, product requirements, technical delivery and operational workflows. My strongest evidence is organised into three focused portfolio examples:
+
+| Start here | What you can evaluate |
+|---|---|
+| [Corporate Travel Platform](https://github.com/NithinRavindran/Corporate-Travel-Platform) | B2B SaaS product thinking: request-to-book journey, policy decisions, supplier integrations, roadmap, metrics and operational risks |
+| [Technical Product Management Lab](https://github.com/NithinRavindran/Technical-Product-Management-Lab) | API contracts, Postman examples, system boundaries, integration failure handling and technical requirements |
+| [Product Management Ownership](https://github.com/NithinRavindran/Product_Management_Ownership) | Discovery, product strategy, prioritisation, requirements, delivery and cross-domain case studies |
+
+**Suggested 10-minute review:** Start with the Corporate Travel PRD, inspect the booking lifecycle and integration artefacts, then review the technical API example. This sequence shows the problem, product decisions and technical implications without requiring a tour of every folder.
+
+**Professional profile:** [LinkedIn](https://www.linkedin.com/in/nithin-ravindran-422895103/) · [GitHub profile](https://github.com/NithinRavindran) · [All repositories](https://github.com/NithinRavindran?tab=repositories)
+
+> Portfolio integrity: domain experience is based on professional context; detailed workflows and technical artefacts are reconstructed or illustrative unless explicitly stated otherwise. Project/team metrics are not individual-only attribution. See the disclosure notes below.
+
+---
 ## ✦ Product management across four domains
 
 I work across technology products where business workflows, user experience, system integrations and operational outcomes meet. My background combines business and systems analysis with product requirements, workflow definition, stakeholder alignment, delivery coordination, UAT and product-performance discussions.
